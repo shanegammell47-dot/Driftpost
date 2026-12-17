@@ -1,0 +1,6 @@
+{
+  "name": "Driftpost",
+  "description": "An interactive playable world postcard studio where you describe a dream destination or upload a landscape photo and explore the living scene in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

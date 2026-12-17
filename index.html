@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Driftpost – Playable World Postcard Studio</title>
+    <meta
+      name="description"
+      content="Describe any dream destination or upload a landscape photo, explore the living world in real time, shift the weather, and share framed postcards."
+    />
+    <meta name="theme-color" content="#111315" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- OpenGraph Social Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Driftpost" />
+    <meta property="og:title" content="Driftpost – Playable World Postcard Studio" />
+    <meta
+      property="og:description"
+      content="Describe any dream destination or upload a landscape photo, explore the living world in real time, shift the weather, and share framed postcards."
+    />
+    <meta
+      property="og:image"
+      content="/src/assets/images/kyoto_lantern_canal_1797219968167.jpg"
+    />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+
+    <!-- Twitter / X Social Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Driftpost – Playable World Postcard Studio" />
+    <meta
+      name="twitter:description"
+      content="Describe any dream destination or upload a landscape photo, explore the living world in real time, shift the weather, and share framed postcards."
+    />
+    <meta
+      name="twitter:image"
+      content="/src/assets/images/kyoto_lantern_canal_1797219968167.jpg"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Driftpost",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "All",
+        "description": "An interactive playable world postcard studio where users describe a dream destination or upload a landscape photo and explore the living scene in real time with WASD movement and live weather prompts.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#111315] text-[#F2F1EC] antialiased selection:bg-[#D94A38]/30 selection:text-white overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

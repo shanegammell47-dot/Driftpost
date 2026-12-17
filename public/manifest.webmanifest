@@ -1,0 +1,19 @@
+{
+  "name": "Driftpost — Playable World Postcard Studio",
+  "short_name": "Driftpost",
+  "description": "Describe a dream destination or upload a landscape photo, explore the living scene in real time, shift the weather, and share framed postcards.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111315",
+  "theme_color": "#111315",
+  "categories": ["entertainment", "games", "photography", "travel"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
